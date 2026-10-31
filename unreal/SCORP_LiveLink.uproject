@@ -1,0 +1,15 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.8",
+	"Category": "",
+	"Description": "Virtual production test bench: SCORP-Mini 2 -> LiveLink / OpenTrackIO",
+	"Plugins": [
+		{ "Name": "RemoteControl", "Enabled": true },
+		{ "Name": "PythonScriptPlugin", "Enabled": true },
+		{ "Name": "LiveLink", "Enabled": true },
+		{ "Name": "LiveLinkOpenTrackIO", "Enabled": true },
+		{ "Name": "LiveLinkFreeD", "Enabled": true },
+		{ "Name": "LiveLinkCamera", "Enabled": true },
+		{ "Name": "VPGimbalLink", "Enabled": true }
+	]
+}

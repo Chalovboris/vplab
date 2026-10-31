@@ -1,0 +1,28 @@
+# build artifacts
+__pycache__/
+*.pyc
+*.pdb
+*.obj
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+build/
+dist/
+*.spec
+.venv/
+# local config
+*.log
+status.json
+plugin_status.json
+stress_report.json
+smooth_report.json
+# OS
+Thumbs.db
+desktop.ini
+# release binaries are published as GitHub Release assets, not committed
+release/
+publish.ps1
+# raw desktop screenshots / personal media: local only (docs/img keeps curated crops)
+vplab/*.png
+vplab/*.jpg
